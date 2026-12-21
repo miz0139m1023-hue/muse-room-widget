@@ -1,5 +1,5 @@
 {
- "favorite": "小さなジンジャーブレッドハウス",
+ "favorite": "小さなトナカイの置物",
  "imageBase": "",
  "scenes": {
   "day-pc": {
@@ -47,7 +47,7 @@
    "to": "06:00"
   }
  },
- "version": "2026-12-14",
+ "version": "2026-12-21",
  "weather": {
   "latitude": 32.80589,
   "longitude": 130.6918,
